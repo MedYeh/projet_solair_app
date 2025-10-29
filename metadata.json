@@ -1,0 +1,5 @@
+{
+  "name": "Shams Power - Estimateur de Projet Solaire",
+  "description": "Une application web interactive pour créer des estimations budgétaires préliminaires pour des projets d'énergie solaire, avec une analyse financière alimentée par l'IA. L'utilisateur peut ajuster les coûts et les sources de financement à l'aide de curseurs pour voir une ventilation détaillée du budget.",
+  "requestFramePermissions": []
+}
